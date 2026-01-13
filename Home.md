@@ -6,4 +6,6 @@ Welcome to SYS-265! In this course, we will take Systems Administration to the n
 
 <img width="626" height="417" alt="{9C18F6CA-6A65-4B5F-9FF2-9970BD859E61}" src="https://github.com/user-attachments/assets/153a0989-5229-4452-8d75-2655a5d786dd" />
 
+## 2025/26 Network Assignments 
+
 ## Week 1
