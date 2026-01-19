@@ -13,3 +13,5 @@ Welcome to SYS-265! In this course, we will take Systems Administration to the n
 <img width="362" height="677" alt="{C1375727-E34A-4173-8427-C109EC167C82}" src="https://github.com/user-attachments/assets/fa3cee6f-5932-4391-b7bf-37aea8872a2d" />
 
 ## Week 1
+
+[Inital_Setup || Module_01 ](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Lab00-%E2%80%90-Routing-and-Windows/_edit)
