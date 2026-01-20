@@ -1,3 +1,7 @@
+# Objective
+
+The objective of this lab is to build a simple, reliable network environment that serves as the foundation for future labs. This lab integrates knowledge from Systems Administration 1 and Network Protocols, focusing on proper environment configuration, host setup, and network reliability.
+
 # OS Configuration
 
 Configure pfSense similarly as you did during SYS255.  If you run into trouble, here's the link to the [SYS255 Lab that covers pfSense](https://drive.google.com/open?id=1a-Kwc611NmL5LO5RuOpHpx0TWYslicZX).  A couple pointers:
@@ -220,6 +224,20 @@ Manually add the PTR records for ad01 and mgmt01. Your PTR records should look s
 
 ## Deliverable 6: Tech Journal - This is similar to last term. This week’s journal should include a course journal page for SYS265 that has an initial entry, and include your notes from your environment configuration (in far more detail than the example). Make sure you include a list of at least 3 terms or topics from the lecture or lab that you want to learn more about, and your research results. Be sure to add your instructor’s GitHub account as a collaborator if your wiki is not public.  
 
+# Topics or Terms for Further Learning
+
+DNS Resolution in Active Directory Domains:
+I want to learn more about how domain-joined devices resolve domain controller names and the role of SRV records in AD.
+
+Group Policy Objects (GPOs) Application:
+Exploring how GPOs are applied to users and computers in a domain environment and best practices for policy design.
+
+Static IP vs. DHCP in Enterprise Networks:
+Understanding when static IP assignment is preferred, how it interacts with DHCP, and implications for scalability and network reliability.
+
+# Summary
+
+This lab reinforced the importance of a properly configured network environment and domain membership for systems administration tasks. All core steps, including static IP configuration, hostname assignment, and domain join, were completed successfully, with troubleshooting notes included for reproducibility.
 
 
 
