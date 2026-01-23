@@ -15,3 +15,7 @@ Welcome to SYS-265! In this course, we will take Systems Administration to the n
 ## Week 1
 
 [Inital_Setup || Module_01 ](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Lab00-%E2%80%90-Routing-and-Windows/_edit)
+
+## Week 2 
+
+[Network Management](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Network-Management)
