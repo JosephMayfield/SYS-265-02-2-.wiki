@@ -109,7 +109,7 @@ Install `nslookup` using:
 
 `dnf install -y bind-utils`
 
-Deliverable 1. Take a screenshot of the output that shows some of the SNMP values from fw01 (note the nslookup to make sure of the hostname):
+**Deliverable 1.** Take a screenshot of the output that shows some of the SNMP values from fw01 (note the nslookup to make sure of the hostname):
 
 <img width="720" height="535" alt="image" src="https://github.com/user-attachments/assets/91cefe1f-2b78-4531-9d05-a987b54bcddc" />
 
@@ -124,6 +124,167 @@ Installing SNMP Server (Again):
 `sudo yum install net-snmp-utils`
 
 <img width="960" height="611" alt="image" src="https://github.com/user-attachments/assets/03052c87-6664-4c4c-8fab-7d65096e289b" />
+
+# Configuring SNMPD.conf:
+
+<img width="565" height="86" alt="image" src="https://github.com/user-attachments/assets/c1f22ab4-85e5-428d-a4c2-fffb80df6fa5" />
+
+**install nano:**
+
+`sudo dnf install -y nano`
+
+`sudo nano snmpd.conf`
+
+**Delete everything within the file and then put in the script below:**
+
+<img width="628" height="104" alt="image" src="https://github.com/user-attachments/assets/4a027c32-0f72-4d4c-ad9e-16fe6711c601" />
+
+**Enabling port 161/UDP:**
+
+<img width="660" height="36" alt="image" src="https://github.com/user-attachments/assets/1f885b66-a009-4e30-a08c-cb77597b3a90" />
+
+**SNMPD Status**
+
+<img width="887" height="324" alt="image" src="https://github.com/user-attachments/assets/e47b80ad-0c0c-4d19-b613-d980a995a0da" />
+
+**Deliverable 2. Provide the output from the following command run on nmon01.**
+
+<img width="499" height="69" alt="image" src="https://github.com/user-attachments/assets/fbeaaab3-fe75-4eda-aaab-c5df65efd906" />
+
+# SetUp SNMP on Windows Boxes
+
+ad01-joseph or ad01-(yourname):
+
+Features:
+
+<img width="251" height="37" alt="image" src="https://github.com/user-attachments/assets/55972158-3771-4c11-bd35-56603678bfd3" />
+
+mgmt01-joseph or ad01-(yourname):
+
+Features:
+
+<img width="238" height="63" alt="image" src="https://github.com/user-attachments/assets/8dc1e6aa-5e53-4230-97c4-8b2ca0e2e967" />
+
+Install:
+
+<img width="579" height="316" alt="image" src="https://github.com/user-attachments/assets/1f3e9964-25a7-4fac-8a67-b46035c29860" />
+
+Enable Remote Management on ad01-joseph or ad01-(yourname)
+
+Right-Click AD01, then click Computer Management:
+
+<img width="838" height="218" alt="image" src="https://github.com/user-attachments/assets/e91bb09b-a78e-4665-abc0-9c4396599057" />
+
+Error As Expected:
+
+<img width="410" height="352" alt="image" src="https://github.com/user-attachments/assets/bf3c03a7-de7c-41e0-af0b-e07112b60010" />
+
+How To Fix The Error:
+
+<img width="842" height="97" alt="image" src="https://github.com/user-attachments/assets/8b1ec7ae-2317-4291-b8be-382613741c1d" />
+
+No More Error:
+
+<img width="539" height="302" alt="image" src="https://github.com/user-attachments/assets/d937beb8-2768-4363-82d1-f776c5d2090b" />
+
+SNMP Service Properties Change:
+
+Click on Services and Applications
+
+<img width="189" height="85" alt="image" src="https://github.com/user-attachments/assets/05bf145e-f242-46aa-821e-ffb1e46b8a83" />
+
+Then Scroll Down Untill You See SNMP Services
+
+<img width="363" height="22" alt="image" src="https://github.com/user-attachments/assets/66e2cc17-f1b7-459c-9a9b-111baed513c8" />
+
+Double-click on it, Go To Security 
+
+<img width="404" height="477" alt="image" src="https://github.com/user-attachments/assets/d0e8ebcb-a377-4d41-a621-497dc9c23045" />
+
+Click Add, then Apply Your Changes by Clicking Add then Apply: 
+
+<img width="329" height="133" alt="image" src="https://github.com/user-attachments/assets/a3f14411-4605-442d-bcd1-cb3667c7d784" />
+
+Make sure To Also Add nmon01-joseph or nmon01-(yourname)
+
+<img width="404" height="210" alt="image" src="https://github.com/user-attachments/assets/4fb85a9b-f71e-44a6-969b-4d94b82143bf" />
+
+Restarting SNMP:
+
+<img width="376" height="175" alt="image" src="https://github.com/user-attachments/assets/1e6083f5-dcb3-43a3-88ee-3a232fc220f0" />
+
+Query ad01-joseph from nmon01-joseph:
+
+<img width="652" height="35" alt="image" src="https://github.com/user-attachments/assets/81a9dd84-b127-4160-9823-f1c2183a5f1f" />
+
+**Deliverable 3. Provide the output of the SNMP system values on ad01 with the following command**
+
+<img width="960" height="171" alt="image" src="https://github.com/user-attachments/assets/3676ebd6-58b2-4ca4-8053-f0efe110f8dd" />
+
+# Capturing snmp packets nmon01->web01
+
+Find your ens using 
+
+`ip -br link`
+
+<img width="698" height="73" alt="image" src="https://github.com/user-attachments/assets/3d210fad-c44e-48a5-8883-0df48c1802d7" />
+
+**Deliverable 4. Provide a screenshot from the tcpdump session on web01 that shows the clear text community string. Remember, anyone in a position to grab packets between nmon01 and the target can see this string.**
+
+<img width="524" height="194" alt="image" src="https://github.com/user-attachments/assets/aef636ee-af5e-47a7-aef5-05fffbc1ac2e" />
+
+<img width="960" height="562" alt="image" src="https://github.com/user-attachments/assets/11b15dfc-38c8-4a5a-b38f-fb82e297aa4e" />
+
+**Deliverable 5:  Make sure you include at least 3 topics/articles from the lecture or lab that you were unfamiliar with, and your research results.
+
+One thing I didn’t know before is SNMP community strings, their use, and the way they work as a kind of authentication. I have found out that community strings, as they are used in SNMPv1 and SNMPv2c, work as a kind of shared password, although they are sent unencrypted with every request. That is the reason the community string appears as a plain string during the capture. This is a major security flaw in older SNMP versions.
+
+Another thing I learned was packet sniffing with the help of tcpdump. I learned about how tcpdump directly interacts with the network interfaces and why it requires super-user privileges to do so. I learned about the filter "udp port 161," which helps to limit the packets to the required data only. I also learned about the ASCII flag (-A) and how it helps to reveal information such as community strings.
+
+I learned about the differences in security levels of SNMPv1 and SNMPv2. I didn’t understand that SNMPv3 has encryption and better authentication. Making a comparison of the two helped me understand the importance of using SNMPv3 and the danger of using SNMPv1 and SNMPv2c.
+
+As a whole, the lab demonstrated how important well-secured network management protocols were and how easily information could be compromised through a process called packet capturing. Seeing the community string in plain text was a good demonstration of why one should avoid older versions of SNMP.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
