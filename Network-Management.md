@@ -235,7 +235,7 @@ Find your ens using
 
 <img width="960" height="562" alt="image" src="https://github.com/user-attachments/assets/11b15dfc-38c8-4a5a-b38f-fb82e297aa4e" />
 
-**Deliverable 5:  Make sure you include at least 3 topics/articles from the lecture or lab that you were unfamiliar with, and your research results.
+**Deliverable 5:  Make sure you include at least 3 topics/articles from the lecture or lab that you were unfamiliar with, and your research results.**
 
 One thing I didn’t know before is SNMP community strings, their use, and the way they work as a kind of authentication. I have found out that community strings, as they are used in SNMPv1 and SNMPv2c, work as a kind of shared password, although they are sent unencrypted with every request. That is the reason the community string appears as a plain string during the capture. This is a major security flaw in older SNMP versions.
 
