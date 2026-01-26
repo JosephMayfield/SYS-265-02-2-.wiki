@@ -53,7 +53,7 @@ Restart SNMP
 
 <img width="130" height="68" alt="image" src="https://github.com/user-attachments/assets/f200e7d3-860e-43a2-a579-d142ffe9916f" />
 
-# Configure nmon01-james
+# Configure nmon01
 
 <img width="398" height="24" alt="image" src="https://github.com/user-attachments/assets/0f46b095-8341-493e-81d3-371236b1c900" />
 
