@@ -283,6 +283,13 @@ Deliverable 9.  Cat the script syntax, show a test running of your script on doc
 
 <img width="660" height="67" alt="image" src="https://github.com/user-attachments/assets/d8b38ffd-7a4d-4ed6-a450-ed9019b82d5a" />
 
+Deliverable 10.  Provide a direct link to the updated secure-ssh.sh file on github.
+
+
+[secure-ssh.sh](https://github.com/JosephMayfield/SYS-265-02-2-/blob/main/DockerProject/linux/ubuntu/secure-ssh.sh)
+
+Deliverable 11.  Provide a link to your tech journal.  Make sure you spend some time on reviewing/explaining what you did with git, ssh and keys. We are raising the bar on tech journal entries.  They should actually be useful, accessible and well formatted.
+
 
 
 
