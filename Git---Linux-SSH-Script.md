@@ -233,6 +233,34 @@ This is what is in the script:
 
 Save and exit
 
+`chmod +x ubuntu/secure-ssh.sh`
+
+<img width="959" height="579" alt="image" src="https://github.com/user-attachments/assets/e5610d86-a1d8-4360-abd5-4bf2069783ce" />
+
+**Deliverable 6.  Provide a screenshot that shows your submitted secure-ssh.sh file**
+
+<img width="940" height="316" alt="image" src="https://github.com/user-attachments/assets/e40ab55c-c2ab-4150-a827-adfc649824ce" />
+
+# RSA keypair
+
+Create an RSA Keypair on web01, with no passphrase required.  Copy the PUBLIC key to the local repo, see the last two lines.
+
+Head to this directory if you haven’t already done so
+
+<img width="571" height="23" alt="image" src="https://github.com/user-attachments/assets/3888bea2-b05e-4406-b97c-993468b64a24" />
+
+Then I ran
+
+<img width="812" height="430" alt="image" src="https://github.com/user-attachments/assets/08d57d8b-c2ed-4129-bf97-21e4125a7c2b" />
+
+Then I ran
+
+<img width="881" height="283" alt="image" src="https://github.com/user-attachments/assets/88c56188-e4d8-463a-93fa-e0bbf8323c51" />
+
+**Deliverable 7. Provide a screenshot similar to the one below that shows your public key on github.**
+
+
+
 
 
 
