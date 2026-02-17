@@ -251,13 +251,11 @@ Head to this directory if you haven’t already done so
 
 Then I ran
 
-<img width="812" height="430" alt="image" src="https://github.com/user-attachments/assets/08d57d8b-c2ed-4129-bf97-21e4125a7c2b" />
-
-Then I ran
-
-<img width="881" height="283" alt="image" src="https://github.com/user-attachments/assets/88c56188-e4d8-463a-93fa-e0bbf8323c51" />
+<img width="929" height="517" alt="image" src="https://github.com/user-attachments/assets/8ea09c7a-344a-4dc9-8257-0ca1bf446ba3" />
 
 **Deliverable 7. Provide a screenshot similar to the one below that shows your public key on github.**
+
+
 
 
 
