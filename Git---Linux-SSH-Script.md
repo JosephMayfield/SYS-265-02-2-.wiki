@@ -122,11 +122,116 @@ I SSH’d into the Docker host through MGMT01 so I could copy the token and use 
 
 **Deliverable 1.  A screenshot similar to the following that shows the configuration files (not your wiki) added to your github site.  Note how the README.md is displayed**
 
+<img width="933" height="345" alt="image" src="https://github.com/user-attachments/assets/67b1f5b6-bfc3-482f-8958-68d1cd35a5d8" />
+
+<img width="1268" height="604" alt="image" src="https://github.com/user-attachments/assets/7c715a71-867b-4f73-b1b5-9bd102ff8c72" />
+
+Git Clone
+
+**Deliverable 2.  Provide a screenshot similar to the one above**
 
 
+<img width="553" height="147" alt="image" src="https://github.com/user-attachments/assets/77f8aa5f-d059-4acc-b204-026fbd85c2db" />
 
+# Git on Windows
 
+<img width="855" height="410" alt="image" src="https://github.com/user-attachments/assets/3a2f5c76-3b18-4c95-820d-56f9e8385059" />
 
+Head to the Install Tab 
+
+Install the Git for Windows /x64
+
+<img width="653" height="207" alt="image" src="https://github.com/user-attachments/assets/3ce11ad4-a42f-46bd-be0b-e75340c57051" />
+
+Open Git
+
+The configuration is all of the default settings
+
+<img width="594" height="461" alt="image" src="https://github.com/user-attachments/assets/a44a8c3f-3196-4b3d-a443-d6426907ded0" />
+
+After installing Git it should be able to show up in your search bar
+
+<img width="784" height="640" alt="image" src="https://github.com/user-attachments/assets/fe2e7568-ad1f-4763-bc2c-9e2a5386d6f1" />
+
+Run Git Bash
+
+This is what it should look like:
+
+<img width="286" height="98" alt="image" src="https://github.com/user-attachments/assets/2331b59a-d18f-4f9a-81ba-f5e2f82fbce4" />
+
+Then we are going to run the Git clone command, and make sure you are in your desktop directory
+
+<img width="529" height="168" alt="image" src="https://github.com/user-attachments/assets/7a36983d-fa53-4649-a6a6-48d198ba4974" />
+
+There we go!
+
+<img width="266" height="227" alt="image" src="https://github.com/user-attachments/assets/ff083cef-9ca2-411d-891d-ff10200dffc7" />
+
+# Modify your repo 
+
+Create a mgmt01 directory with a README.md file with some arbitrary content.
+
+<img width="560" height="353" alt="image" src="https://github.com/user-attachments/assets/da4e3597-7ad3-4b87-89ad-9bb008522eff" />
+
+Then here is the rest of the commands I ran
+
+<img width="776" height="386" alt="image" src="https://github.com/user-attachments/assets/3101c318-597b-4051-861f-28d5fe5e8ed7" />
+
+Below when running git push it is going to have you sign in. Just use the token from earlier as a sign in because passwords wont work.
+
+<img width="573" height="249" alt="image" src="https://github.com/user-attachments/assets/dafbf686-2059-4840-8de1-7f8fda768707" />
+
+**Deliverable 3.  Screenshot similar to the one below**
+
+<img width="925" height="260" alt="image" src="https://github.com/user-attachments/assets/0b2d7046-4184-41ac-ac42-1ecd88386efc" />
+
+Now we are going to do the same thing but change it to OOPS
+
+Putting our actual hostname in the README
+
+<img width="519" height="109" alt="image" src="https://github.com/user-attachments/assets/cc8497a7-e569-4116-913c-80309fc699e7" />
+
+Then I ran
+
+<img width="758" height="469" alt="image" src="https://github.com/user-attachments/assets/66541cd1-270a-4eb5-a2e8-f94c38dbf3cc" />
+
+Refresh your github page and then you should have oops on the README file:
+
+<img width="932" height="337" alt="image" src="https://github.com/user-attachments/assets/963495dc-841f-48b8-bf29-733271f7723b" />
+
+**Deliverable 4.  Re-commit with the comment, “oops”, and push.  Provide a screenshot similar to the one below.**
+
+# Git pull
+
+Now the local repository on docker01 is out of sync with the online version because of the push from mgmt01 that is not reflected in the local repo on docker01.  Let's sort that out.
+
+Deliverable 5.  Provide a screenshot similar to the one below, that shows README.md being pulled.
+
+<img width="598" height="325" alt="image" src="https://github.com/user-attachments/assets/300189a9-b4ea-45bd-b77f-0a5a1ae686a7" />
+
+Install git
+
+<img width="637" height="155" alt="image" src="https://github.com/user-attachments/assets/945af5a0-6593-45ed-808d-e24e713333fb" />
+
+Then clone it
+
+<img width="907" height="135" alt="image" src="https://github.com/user-attachments/assets/0a888e50-6789-45f7-915f-137d88cbf3de" />
+
+# Part 2: Hardening SSH
+
+Clone your tech journal to web01.  You will need to install Git.
+
+Let's organize our local repository a bit and then push the changes up to Github.  We are going to create a few directories and a shell script called secure-ssh.sh
+
+* Heads Up: As discussed earlier, there’s Doc Drift throughout, so please focus & proceed accordingly 
+
+<img width="794" height="105" alt="image" src="https://github.com/user-attachments/assets/228dd40a-4cae-46b8-a8b5-894637b360e3" />
+
+This is what is in the script:
+
+<img width="634" height="172" alt="image" src="https://github.com/user-attachments/assets/9d9dd440-65f6-4e1c-858f-a8e357ede60d" />
+
+Save and exit
 
 
 
