@@ -205,7 +205,7 @@ Refresh your github page and then you should have oops on the README file:
 
 Now the local repository on docker01 is out of sync with the online version because of the push from mgmt01 that is not reflected in the local repo on docker01.  Let's sort that out.
 
-Deliverable 5.  Provide a screenshot similar to the one below, that shows README.md being pulled.
+**Deliverable 5.  Provide a screenshot similar to the one below, that shows README.md being pulled.**
 
 <img width="598" height="325" alt="image" src="https://github.com/user-attachments/assets/300189a9-b4ea-45bd-b77f-0a5a1ae686a7" />
 
@@ -277,18 +277,20 @@ Then head to the secure-ssh file and edit the script
 
 This is the change that I made:
 
-Deliverable 9.  Cat the script syntax, show a test running of your script on docker01, and the passwordless ssh login from web01 (similar to above).
+**Deliverable 9.  Cat the script syntax, show a test running of your script on docker01, and the passwordless ssh login from web01 (similar to above).**
 
 <img width="873" height="401" alt="image" src="https://github.com/user-attachments/assets/cebae3b0-aa66-4dbe-b1c6-bb1a74a3b0ea" />
 
 <img width="660" height="67" alt="image" src="https://github.com/user-attachments/assets/d8b38ffd-7a4d-4ed6-a450-ed9019b82d5a" />
 
-Deliverable 10.  Provide a direct link to the updated secure-ssh.sh file on github.
+**Deliverable 10.  Provide a direct link to the updated secure-ssh.sh file on github.**
 
 
 [secure-ssh.sh](https://github.com/JosephMayfield/SYS-265-02-2-/blob/main/DockerProject/linux/ubuntu/secure-ssh.sh)
 
-Deliverable 11.  Provide a link to your tech journal.  Make sure you spend some time on reviewing/explaining what you did with git, ssh and keys. We are raising the bar on tech journal entries.  They should actually be useful, accessible and well formatted.
+**Deliverable 11.  Provide a link to your tech journal.  Make sure you spend some time on reviewing/explaining what you did with git, ssh and keys. We are raising the bar on tech journal entries.  They should actually be useful, accessible and well formatted.**
+
+
 
 
 
