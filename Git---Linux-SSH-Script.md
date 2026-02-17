@@ -255,6 +255,36 @@ Then I ran
 
 **Deliverable 7. Provide a screenshot similar to the one below that shows your public key on github.**
 
+<img width="1266" height="352" alt="image" src="https://github.com/user-attachments/assets/3ad4492d-7461-4969-a33e-093541698ee0" />
+
+`Git Pull`
+
+Then I ran
+
+<img width="926" height="117" alt="image" src="https://github.com/user-attachments/assets/0b7177f3-7299-4632-9c07-98c165c6c6b2" />
+
+After this I attempted to SSH and it worked! No password was needed as well
+
+**Deliverable 8.  Provide a screenshot, showing the passwordless login.**
+
+<img width="807" height="662" alt="image" src="https://github.com/user-attachments/assets/f2b8dc21-9f8b-44f8-afa1-3d4fc1b68737" />
+
+Exit out of the SSH
+
+Then head to the secure-ssh file and edit the script
+
+<img width="696" height="139" alt="image" src="https://github.com/user-attachments/assets/8dcbdb24-7187-4511-a1a6-151bfd152acf" />
+
+This is the change that I made:
+
+Deliverable 9.  Cat the script syntax, show a test running of your script on docker01, and the passwordless ssh login from web01 (similar to above).
+
+<img width="873" height="401" alt="image" src="https://github.com/user-attachments/assets/cebae3b0-aa66-4dbe-b1c6-bb1a74a3b0ea" />
+
+<img width="660" height="67" alt="image" src="https://github.com/user-attachments/assets/d8b38ffd-7a4d-4ed6-a450-ed9019b82d5a" />
+
+
+
 
 
 
