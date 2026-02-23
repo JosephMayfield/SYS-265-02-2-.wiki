@@ -142,7 +142,7 @@ Looks like:
 
 # Deliverable 1. Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address). Elevate to root using sudo -i and within the session, ping champlain.edu.
 
-* Back on mgmt01-daniel --> Powershell --> ssh joseph@docker01-joseph
+* Back on mgmt01-joseph --> Powershell --> ssh joseph@docker01-joseph
 
 **Looks like:**
 
