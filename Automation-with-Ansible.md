@@ -26,12 +26,12 @@ Netplan Config:
 
 **Account Creation:**
 
-adduser joseph-loc
+`adduser joseph-loc`
 
-adduser deployer
+`adduser deployer`
 
-usermod -aG sudo joseph-loc
-usermod -aG sudo deployer
+`usermod -aG sudo joseph-loc`
+`usermod -aG sudo deployer`
 
 Hostname Config:
 
