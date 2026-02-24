@@ -87,6 +87,61 @@ confirmation:
 
 <img width="763" height="473" alt="{1E60B223-050D-42DC-B66A-4FA74540EA4C}" src="https://github.com/user-attachments/assets/7c3bd1ef-33b3-4c37-9548-c12549f4249c" />
 
+**Deliverable 2. Within your ssh login as a named sudo user, use sudo su - deployer to switch to the deployer user. Provide a screenshot similar to the one below.**
+
+<img width="577" height="144" alt="image" src="https://github.com/user-attachments/assets/37f0fb5f-92b3-4bdb-a598-9856c0b1123d" />
+
+## Installing Ansible
+
+`sudo apt install ansible sshpass python3-paramiko`
+
+**Deliverable 3. Provide a screenshot similar to the one below, indicating a successful ansible installation:**
+
+`ansible --version`
+
+<img width="866" height="180" alt="image" src="https://github.com/user-attachments/assets/1db29164-05fc-4f2f-91fb-9b2f2b66c4ee" />
+
+## SSH Keys
+
+create sudoers file on all 3 boxes: (I used NANO against my will VIM SUPREMACY)
+
+**I had to install vim on rocky**
+
+`vim /etc/sudoers.d/sys265`
+
+<img width="481" height="60" alt="image" src="https://github.com/user-attachments/assets/06242f52-78ba-4dc1-ac5f-0a718307e254" />
+
+As the deployer user on controller, create an RSA keypair with a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on ansible1 and ansible2.
+
+`ssh-keygen -t rsa -b 4096`
+
+<img width="655" height="356" alt="image" src="https://github.com/user-attachments/assets/408855df-bec6-417c-bae6-9acbd29137b1" />
+
+### KeyGen
+
+`eval $(ssh-agent)`
+
+<img width="442" height="41" alt="image" src="https://github.com/user-attachments/assets/b884ce06-4300-433b-b7a8-abab3cecc066" />
+
+### ssh-copy-id:
+
+`ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@10.0.5.91`
+
+`ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@10.0.5.92`
+
+Successful SSH without password:
+
+<img width="674" height="165" alt="image" src="https://github.com/user-attachments/assets/f2d92954-1ed0-404a-8286-10153ae8e49d" />
+
+**Deliverable 4. Demonstrate passwordless ssh with rsa authentication to both ansible1 and ansible2 from the controller. Provide a screenshot similar to the one below that shows passwordless authentication and then passwordless elevation to root on each system.**
+
+<img width="694" height="407" alt="image" src="https://github.com/user-attachments/assets/507f9951-c85e-4bff-8fe2-3e4f5f354b20" />
+
+## First run
+
+Setup the following directory hierarchy and inventory file on controller-yourname. The assumption is that ansible1-yourname and ansible2-yourname resolve via DNS. Run the first ansible ping.
+
+I ran into issues echoing into inventory.txt so I sudo -i into root and then ran it again while writing the absolute path since I was now a different user
 
 
 
@@ -105,19 +160,6 @@ confirmation:
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-<img width="729" height="258" alt="{C2FB84A4-D308-44E8-A998-1E1872438BB9}" src="https://github.com/user-attachments/assets/dde8bc2b-7966-428b-bb41-50abc1b58bd8" />
 
 
 
