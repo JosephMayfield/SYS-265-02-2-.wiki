@@ -143,6 +143,72 @@ Setup the following directory hierarchy and inventory file on controller-yournam
 
 I ran into issues echoing into inventory.txt so I sudo -i into root and then ran it again while writing the absolute path since I was now a different user
 
+`pwd` (should return /home/deployer)
+
+`mkdir -p ansible/roles`
+
+`cd ansible/`
+
+`echo ansible01-joseph>> inventory.txt`
+
+`echo ansible02-joseph>> inventory.txt`
+
+`cat inventory.txt` (Quality Assurance)
+
+`ansible all -m ping -i inventory.txt`
+
+<img width="622" height="22" alt="image" src="https://github.com/user-attachments/assets/884c0268-8593-4655-a135-8a9a9f88659c" />
+
+<img width="498" height="246" alt="image" src="https://github.com/user-attachments/assets/43e7e610-0e3c-4174-9333-5669a4c4dc61" />
+
+Try a few ad-hoc operating system commands similar to the use of id below
+
+<img width="593" height="17" alt="image" src="https://github.com/user-attachments/assets/31083f34-0ee9-4643-9bc8-d76b049b6618" />
+
+<img width="937" height="118" alt="image" src="https://github.com/user-attachments/assets/d253bbc3-4d89-4bb0-b4ce-27beb0f09650" />
+
+Deliverable 5. Provide a screenshot of one of your executed commands (not id)
+
+<img width="938" height="197" alt="image" src="https://github.com/user-attachments/assets/0ffb913c-4340-476c-8fa5-855492616e64" />
+
+(IGNORE THE TEXT IN RED. I FORGOT TO ADD ANSIBLE01 AND PUT ANSIBLE WHEN DOING THE ECHO COMMANDS.)
+
+Update your inventory to categorize your ansible2 host by type. Then test ping against just the hosts under the [webmin] tag
+
+`nano inventory.txt`
+
+<img width="567" height="116" alt="image" src="https://github.com/user-attachments/assets/8ebe13b3-7115-4281-9c2a-4b3bb00ea775" />
+
+`ansible webmin -m ping -i inventory.txt`
+
+<img width="687" height="148" alt="image" src="https://github.com/user-attachments/assets/01aa35f4-9ba6-4a41-b544-e66ca66b8424" />
+
+## webmin playbook installation
+
+`ansible-galaxy install semuadmin.webmin -p roles/`
+
+<img width="839" height="98" alt="image" src="https://github.com/user-attachments/assets/d0905dc0-2241-437c-b2e5-56c1e1a2bf30" />
+
+`ls roles/`
+
+<img width="418" height="55" alt="image" src="https://github.com/user-attachments/assets/abd9c645-4691-440c-9859-5b0a92e6cf35" />
+
+**Login to webmin as root@ansible02-joseph**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
