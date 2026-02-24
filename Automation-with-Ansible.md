@@ -37,9 +37,15 @@ Hostname Config:
 
 `sudo vim /etc/hostnme`
 
+<img width="138" height="43" alt="image" src="https://github.com/user-attachments/assets/205a2281-0f77-433e-815c-8be9944a2aed" />
+
 `sudo vim /etc/hosts`
 
+<img width="394" height="144" alt="image" src="https://github.com/user-attachments/assets/f85e14df-9b95-4704-9356-a2e55dd3fea8" />
+
 `sudo vim /etc/cloud/cloud.cfg`
+
+<img width="492" height="51" alt="image" src="https://github.com/user-attachments/assets/ebe90bf1-7948-4074-a9b0-6feedbb40b79" />
 
 `sudo systemctl reboot`
 
