@@ -310,6 +310,27 @@ You want to see:
 
 <img width="1257" height="98" alt="image" src="https://github.com/user-attachments/assets/212a6f25-b00b-47a9-bd40-307f10d26874" />
 
+**Deliverable 8: Provide a screenshot of your new service functionality from a remote client perspective.**
+
+Had to install git:
+
+`sudo yum install git -y`
+
+or
+
+`sudo yum install git`
+
+<img width="387" height="92" alt="image" src="https://github.com/user-attachments/assets/a4e08b95-4090-43af-bb60-6ecee7c67605" />
+
+## Windows Automation
+
+In Systems Administration 1, we learned the fundamentals of Linux automation using Ansible. Now, we will expand on that knowledge by exploring how the same automation framework can be applied to Windows administration.
+
+## Preparing MGMT01 for Ansible configuration.
+
+
+
+
 
 
 
