@@ -189,11 +189,57 @@ Update your inventory to categorize your ansible2 host by type. Then test ping a
 
 <img width="839" height="98" alt="image" src="https://github.com/user-attachments/assets/d0905dc0-2241-437c-b2e5-56c1e1a2bf30" />
 
+**In the event that Ansible Galaxy cannot be used, implement an alternative solution or build custom roles as needed.**
+
+I created a file named .webmin.yml inside the /ansible/roles directory.
+
+<img width="420" height="703" alt="image" src="https://github.com/user-attachments/assets/f879d495-393b-4c05-823c-08a22757149c" />
+
+Save and exit
+
+Then back out of the roles directory with this command
+
+`Cd ..`
+
+You should now be in the ‘/ansible’ directory and not ‘/ansible/roles’
+
+**Run the play book!**
+
+<img width="752" height="30" alt="image" src="https://github.com/user-attachments/assets/50dc96f3-1e33-456c-a39b-391a50d6fbb8" />
+
+What you will see: 
+
+<img width="1261" height="264" alt="image" src="https://github.com/user-attachments/assets/96bcc099-120c-45c0-8a0c-7a1d4d04f297" />
+
+This will take a couple minutes, go grab some popcorn
+
+<img width="1262" height="173" alt="image" src="https://github.com/user-attachments/assets/9c596ac2-3937-4771-9baf-b149e3551b6f" />
+
+
 `ls roles/`
 
 <img width="418" height="55" alt="image" src="https://github.com/user-attachments/assets/abd9c645-4691-440c-9859-5b0a92e6cf35" />
 
 **Login to webmin as root@ansible02-joseph**
+
+Then on mgmt open a brower and here is what I typed:
+
+ansible02-joseph.joseph.local:10000
+
+<img width="946" height="562" alt="image" src="https://github.com/user-attachments/assets/79a7441b-7bc7-4a79-98a1-c80cd54dd57a" />
+
+Click advance, then continue
+
+**Log in with root and your root's password**
+
+**Deliverable 6.  Provide a screenshot that shows some aspect of Webmin's logged-in interface like the one shown below:**
+
+<img width="1278" height="758" alt="image" src="https://github.com/user-attachments/assets/dde98412-c1c1-4888-a826-1e05e234a6a7" />
+
+
+
+
+
 
 
 
