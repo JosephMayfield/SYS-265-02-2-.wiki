@@ -236,8 +236,79 @@ Click advance, then continue
 
 <img width="1278" height="758" alt="image" src="https://github.com/user-attachments/assets/dde98412-c1c1-4888-a826-1e05e234a6a7" />
 
+## Ansible Galaxy
 
+Head over to galaxy.ansible.com and spend some time looking for roles that are built for CentOS, Redhat or EL version 7.
 
+<img width="831" height="402" alt="image" src="https://github.com/user-attachments/assets/f0dfafe2-2424-49ae-980f-5e9f8dad5a2f" />
+
+**Deliverable 7: Deploy a different role to ansible1. Provide a screenshot of your successful playbook execution**
+
+First, we're going to put Ansible into its own category in the **inventory.txt** file
+
+**cd ansible**
+
+Next
+
+**sudo nano inventory.txt**
+
+<img width="740" height="180" alt="image" src="https://github.com/user-attachments/assets/f21e5ae4-0870-4c11-b6fc-d4b32521eb51" />
+
+**CTRL + X**
+
+**Y**
+
+**ENTER**
+
+Then
+
+<img width="658" height="147" alt="image" src="https://github.com/user-attachments/assets/1cf2a54a-5801-4869-9632-b239dcbd3d2d" />
+
+Create a New Role (Different From Webmin)
+
+`ansible-galaxy init roles/httpd`
+
+<img width="582" height="34" alt="image" src="https://github.com/user-attachments/assets/e1d56eed-5273-4de6-ab0a-1552e338e0a0" />
+
+Edit the Role Tasks
+
+`nano roles/httpd/tasks/main.yml`
+
+<img width="795" height="148" alt="image" src="https://github.com/user-attachments/assets/caafc2a7-fe0a-4307-9b20-135443686d20" />
+
+Delete everything inside and paste:
+
+<img width="437" height="340" alt="image" src="https://github.com/user-attachments/assets/6e5a9f43-bbd0-4798-b93b-a283d9dd2cd4" />
+
+Save and exit.
+
+Create the Playbook
+
+`nano deploy-httpd.yml`
+
+<img width="137" height="83" alt="image" src="https://github.com/user-attachments/assets/00671f2e-e043-4e91-8965-df4b91f0ec78" />
+
+Save and exit.
+
+Run It
+
+`clear`
+
+Then run:
+
+`ansible-playbook -i inventory.txt deploy-httpd.yml`
+
+<img width="803" height="132" alt="image" src="https://github.com/user-attachments/assets/cee5d36c-9124-4ba9-862e-d18e817a572a" />
+
+Progress: 
+
+<img width="1258" height="189" alt="image" src="https://github.com/user-attachments/assets/c6976546-4767-4130-9bdd-4ca01412511c" />
+
+**Deliverable 7: Deploy a different role to ansible1. Provide a screenshot of your successful playbook execution**
+
+You want to see: 
+
+<img width="1257" height="98" alt="image" src="https://github.com/user-attachments/assets/212a6f25-b00b-47a9-bd40-307f10d26874" />
 
 
 
