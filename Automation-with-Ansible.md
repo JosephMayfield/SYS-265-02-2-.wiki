@@ -398,9 +398,7 @@ Deliverable 10. Provide a screenshot similar to the one below that shows a succe
 
 <img width="692" height="81" alt="image" src="https://github.com/user-attachments/assets/57637bb2-d438-4d89-80d0-69c4d35c53a6" />
 
-**Deliverable 11. Rerun the playbook with successful pings on wks1 and mgmt1 similar to the one below**
-
-****Go to wks01****
+# Go to wks01
 
 go to powershell and run:
 
@@ -444,9 +442,34 @@ Exit and Save
 
 ****ansible windows -i inventory.txt -m win_ping****
 
+**Deliverable 11. Rerun the playbook with successful pings on wks1 and mgmt1 similar to the one below**
+
+
 <img width="752" height="148" alt="image" src="https://github.com/user-attachments/assets/448c275b-2931-46b0-806f-dbf90f054695" />
 
+## Software deployment using win_chocolatey
 
+Construct a new playbook within the roles directory called windows_software.yml. This is a simple playbook that uses built-in ansible functionality as opposed to a downloaded role. The list of tasks below will use a module called win_chocolatey which is a package manager for Windows similar to apt-get or yum that is becoming more popular in enterprises.
+
+.yml file:
+
+**Create the file:**
+
+`nano roles/windows_software.yml`
+
+<img width="793" height="269" alt="image" src="https://github.com/user-attachments/assets/b7f68bb1-a469-4db7-9262-30df7c930d73" />
+
+# Deliverable 12.  Provide a screenshot showing the successful playbook run and software installation.
+
+<img width="609" height="278" alt="image" src="https://github.com/user-attachments/assets/5c20ae71-7572-4f39-ae61-64821ce0b352" />
+
+Run:
+
+<img width="1004" height="241" alt="image" src="https://github.com/user-attachments/assets/c7548d4d-8d80-45df-8235-c744762a9430" />
+
+**Deliverable 13.  Provide a screenshot from an ssh session to mgmt01 that displays installed packages similar to the one below, notepad++ should be there.**
+
+<img width="1060" height="411" alt="image" src="https://github.com/user-attachments/assets/61560432-1fa6-4386-a076-c71b9b77816f" />
 
 
 
