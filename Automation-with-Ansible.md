@@ -328,6 +328,104 @@ In Systems Administration 1, we learned the fundamentals of Linux automation usi
 
 ## Preparing MGMT01 for Ansible configuration.
 
+The lab guide is outdated, download from here:
+
+https://github.com/PowerShell/Win32-OpenSSH/releases
+
+<img width="857" height="43" alt="image" src="https://github.com/user-attachments/assets/d663c784-0228-4453-9ef1-f8cc9c0c64dc" />
+
+Go to powershell and run this while being in the downloads directory
+
+<img width="812" height="248" alt="image" src="https://github.com/user-attachments/assets/dc256a45-e006-4890-b8f2-78585b401efe" />
+
+Set Startup to Automatic:
+
+`&sc.exe config sshd start= auto`
+
+`&sc.exe config ssh-agent start= auto`
+
+<img width="666" height="71" alt="image" src="https://github.com/user-attachments/assets/6907739d-0ec4-418a-9d5f-d1d4b7392186" />
+
+start ssh:
+
+<img width="571" height="178" alt="image" src="https://github.com/user-attachments/assets/89c6c1c0-2ca7-43ed-8fc4-05b23b77a481" />
+
+I already have it running it should be fine if its already running for you too
+
+Open Port 22:
+
+`netsh advfirewall firewall add rule name="Open Port 22" dir=in action=allow protocol=TCP localport=22`
+
+<img width="961" height="61" alt="image" src="https://github.com/user-attachments/assets/6f2ea4db-202b-4630-8582-dc5c286e8f23" />
+
+## Set Powershell to be the Default Shell for SSH
+
+**Deliverable 9. Provide a screenshot that shows a successful ssh login to a powershell prompt from controller to mgmt01 similar to the one below.**
+
+<img width="1601" height="589" alt="image" src="https://github.com/user-attachments/assets/6fe9ae6b-a261-4a8b-86b8-9c3686e2f1b8" />
+
+Update your inventory file to add a new group called windows with mgmt01-yourname as the host in that group. Also include the variables associated with that group [windows:vars].
+
+**cd into ansible on deployer@controller01-yourname:**
+
+<img width="508" height="82" alt="image" src="https://github.com/user-attachments/assets/273ce549-0a36-40a3-a6a2-69865df876a8" />
+
+Then:
+
+<img width="249" height="99" alt="image" src="https://github.com/user-attachments/assets/c8df070f-f1f4-4d33-885d-9d7b7d2ba31f" />
+
+It should fully look like this:
+
+<img width="460" height="322" alt="image" src="https://github.com/user-attachments/assets/61bd6588-6785-4454-9635-6972756ad1a7" />
+
+Test webmin only:
+
+`ansible webmin -m ping -i inventory.txt`
+
+<img width="660" height="170" alt="image" src="https://github.com/user-attachments/assets/96452626-e6cf-4757-8f27-6f7addff023f" />
+
+test windows only:
+
+ansible windows -i inventory.txt -m win_ping
+
+<img width="719" height="84" alt="image" src="https://github.com/user-attachments/assets/4f014e70-4d92-4997-b7ef-713684be81c9" />
+
+`cat inventory.txt`
+
+<img width="563" height="337" alt="image" src="https://github.com/user-attachments/assets/1de2a330-b62c-4c92-b6aa-5456dd8e7e09" />
+
+Deliverable 10. Provide a screenshot similar to the one below that shows a successful win_ping from controller to mgmt01.
+
+<img width="692" height="81" alt="image" src="https://github.com/user-attachments/assets/57637bb2-d438-4d89-80d0-69c4d35c53a6" />
+
+**Deliverable 11. Rerun the playbook with successful pings on wks1 and mgmt1 similar to the one below**
+
+`nano inventory.txt`
+
+<img width="475" height="23" alt="image" src="https://github.com/user-attachments/assets/eb7fc90e-9a12-4ee3-ba9a-5b2d59d72a7b" />
+
+add **wks01-yourname**
+
+<img width="118" height="69" alt="image" src="https://github.com/user-attachments/assets/50a4f947-9915-49db-a81d-db8d261ad57f" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
