@@ -400,13 +400,55 @@ Deliverable 10. Provide a screenshot similar to the one below that shows a succe
 
 **Deliverable 11. Rerun the playbook with successful pings on wks1 and mgmt1 similar to the one below**
 
+****Go to wks01****
+
+go to powershell and run:
+
+``winrm quickconfig -force``
+
+The run: 
+
+``Enable-PSRemoting -Force``
+
+Allow Basic + NTLM Authentication
+
+``Set-Item -Path WSMan:\localhost\Service\Auth\Basic -Value $true``
+
+``Set-Item -Path WSMan:\localhost\Service\Auth\NTLM -Value $true``
+
+Allow Unencrypted (for lab environments)
+
+``Set-Item -Path WSMan:\localhost\Service\AllowUnencrypted -Value $true``
+
+Restart WinRM
+
+``Restart-Service WinRM``
+
+Now Test Port 5985 From ****Controller****
+
+``nc -zv <windows_ip> 5985``
+
+If that says:
+
+****succeeded****
+
+Run:
+
 `nano inventory.txt`
 
-<img width="475" height="23" alt="image" src="https://github.com/user-attachments/assets/eb7fc90e-9a12-4ee3-ba9a-5b2d59d72a7b" />
+add this:
 
-add **wks01-yourname**
+<img width="394" height="327" alt="image" src="https://github.com/user-attachments/assets/dffb520a-a584-4d58-9fac-f55c7b966569" />
 
-<img width="118" height="69" alt="image" src="https://github.com/user-attachments/assets/50a4f947-9915-49db-a81d-db8d261ad57f" />
+Exit and Save
+
+****ansible windows -i inventory.txt -m win_ping****
+
+<img width="752" height="148" alt="image" src="https://github.com/user-attachments/assets/448c275b-2931-46b0-806f-dbf90f054695" />
+
+
+
+
 
 
 
