@@ -29,3 +29,8 @@ Welcome to SYS-265! In this course, we will take Systems Administration to the n
 ## Week 5
 
 [Git + Linux SSH Script](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Git---Linux-SSH-Script)
+
+## Week 6
+
+[Automation With Ansible](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Automation-with-Ansible)
+
