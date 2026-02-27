@@ -1,0 +1,45 @@
+## STEP 1 — Make Project Folder
+
+`mkdir docker-database-project`
+`cd docker-database-project`
+
+<img width="531" height="72" alt="{20BBADA7-BDE8-4FA3-8FFD-434B43CCB7DB}" src="https://github.com/user-attachments/assets/0c0c2d06-57cd-4713-9b5b-8846e5ef7857" />
+
+## STEP 2 — Create docker-compose.yml
+
+`nano docker-compose.yml`
+
+Type this:
+
+<img width="782" height="621" alt="{03931E0B-7F93-44B6-8036-8AB8DE0A0343}" src="https://github.com/user-attachments/assets/24d9c719-28f7-4f1f-ba85-422972699f36" />
+
+## STEP 3 — Start Containers
+
+`docker compose up -d`
+
+<img width="1266" height="230" alt="{869346BE-4E26-4776-9CB3-BA052B151699}" src="https://github.com/user-attachments/assets/31112c0c-01e0-4a76-8e75-bfedc524ef38" />
+
+## STEP 4 — Verify It’s Running
+
+`docker ps`
+
+**You should see:**
+
+* mydb
+
+* myadminer
+
+<img width="1267" height="177" alt="image" src="https://github.com/user-attachments/assets/953d7317-076a-4a06-a6ca-df82c1afc2b1" />
+
+**Also check:**
+
+`docker volume ls`
+`docker network ls`
+
+<img width="647" height="220" alt="image" src="https://github.com/user-attachments/assets/c9e5daa5-d1ff-452c-8bf8-84eb500d8a9e" />
+
+## STEP 5 — Get Your Docker VM IP
+
+
+
+
