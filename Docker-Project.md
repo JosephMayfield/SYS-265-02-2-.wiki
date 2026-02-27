@@ -40,6 +40,69 @@ Type this:
 
 ## STEP 5 — Get Your Docker VM IP
 
+`ip a`
+
+<img width="102" height="16" alt="image" src="https://github.com/user-attachments/assets/b450c90a-30eb-4bab-962c-5831a56cc6b1" />
+
+Thats your docker ip.
+
+## STEP 6 — Access From mgmt01 or wks01
+
+**Open a browser and go to:**
+
+<img width="1277" height="416" alt="image" src="https://github.com/user-attachments/assets/f8f1dec8-6227-4e53-9534-645a2552edbc" />
+
+You will see the Adminer login screen.
+
+## STEP 7 — Log Into Database
+
+**Use:**
+
+**System: MySQL**
+
+**Server: db**
+
+**Username: testuser**
+
+**Password: testpassword**
+
+**Database: testdb**
+
+**Click Login.**
+
+**If it logs in → SUCCESS 🎉**
+
+<img width="1283" height="488" alt="image" src="https://github.com/user-attachments/assets/f22786d1-a9fa-4428-b558-636bb1db71c0" />
+
+# STEP 8 — Create a Table (For Demo Video)
+
+**Inside Adminer:**
+
+**Click testdb**
+
+**Create new table called students**
+
+**Add fields:**
+
+**id (int, primary key, auto increment)**
+
+**name (varchar 100)**
+
+**Save**
+
+**Insert sample row**
+
+**Now you can show the database working.**
+
+<img width="1279" height="580" alt="image" src="https://github.com/user-attachments/assets/5589c6e0-79c4-45eb-ab8b-85830a69a63c" />
+
+
+
+
+
+
+
+
 
 
 
