@@ -22,17 +22,21 @@ Welcome to SYS-265! In this course, we will take Systems Administration to the n
 
 [DHCP](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/DHCP)
 
-## Week 4 
+## Week 3
 
 [Docker Lab](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Docker-Lab)
 
 [Docker Project](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Docker-Project)
 
-## Week 5
+## Week 4
 
 [Git + Linux SSH Script](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Git---Linux-SSH-Script)
 
-## Week 6
+## Week 5
 
 [Automation With Ansible](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Automation-with-Ansible)
+
+## Week 6 
+
+
 
