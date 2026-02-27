@@ -26,6 +26,8 @@ Welcome to SYS-265! In this course, we will take Systems Administration to the n
 
 [Docker Lab](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Docker-Lab)
 
+[Docker Project](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Docker-Project)
+
 ## Week 5
 
 [Git + Linux SSH Script](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/Git---Linux-SSH-Script)
