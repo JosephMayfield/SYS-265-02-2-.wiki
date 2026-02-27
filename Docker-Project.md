@@ -102,7 +102,7 @@ https://github.com/JosephMayfield/SYS-265-02-2-/blob/main/README(1).md
 
 https://github.com/JosephMayfield/SYS-265-02-2-/blob/main/docker-compose.yml
 
-2.  A demo video that shows your dockerized application running and accessible via a client system like mgmt01 or wks01 ([Sample Deliverable Video](https://drive.google.com/file/d/1y0zFqpRDh5csbTMghFXnhUjj98EYAgaU/view?usp=sharing)).  Provide a Google Drive link.
+**2.  A demo video that shows your dockerized application running and accessible via a client system like mgmt01 or wks01 ([Sample Deliverable Video](https://drive.google.com/file/d/1y0zFqpRDh5csbTMghFXnhUjj98EYAgaU/view?usp=sharing)).  Provide a Google Drive link.**
 
 https://drive.google.com/file/d/1RrKYLHmTD79oVi0CaYRvc-LTfMtKKiYq/view?usp=sharing
 
