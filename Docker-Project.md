@@ -96,11 +96,18 @@ You will see the Adminer login screen.
 
 <img width="1279" height="580" alt="image" src="https://github.com/user-attachments/assets/5589c6e0-79c4-45eb-ab8b-85830a69a63c" />
 
-1. A GitHub based build document showing all those steps you took to deploy, configure and use your dockerized application with links to your specific docker configuration files.  Provide a link.
+**1. A GitHub based build document showing all those steps you took to deploy, configure and use your dockerized application with links to your specific docker configuration files.  Provide a link.**
 
 https://github.com/JosephMayfield/SYS-265-02-2-/blob/main/README(1).md
 
 https://github.com/JosephMayfield/SYS-265-02-2-/blob/main/docker-compose.yml
+
+2.  A demo video that shows your dockerized application running and accessible via a client system like mgmt01 or wks01 ([Sample Deliverable Video](https://drive.google.com/file/d/1y0zFqpRDh5csbTMghFXnhUjj98EYAgaU/view?usp=sharing)).  Provide a Google Drive link.
+
+https://drive.google.com/file/d/1RrKYLHmTD79oVi0CaYRvc-LTfMtKKiYq/view?usp=sharing
+
+
+
 
 
 
