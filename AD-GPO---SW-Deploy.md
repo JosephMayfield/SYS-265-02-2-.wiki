@@ -91,10 +91,9 @@ With the new GPO setting
 
 **One screenshot of Powershell displaying the only single System information event log from source Application Management Group Policy which validates “The install of application PuTTY release 0.80 (64-bit) from policy Deploy SW succeeded” on WKS01.**
 
-`Get-EventLog -LogName System | Where-Object { $_.Source -eq "Application Management Group Policy" }`
+`Get-WinEvent -FilterHashtable @{LogName='System'; ProviderName='Application Management Group Policy'; Id=302} | Sort-Object TimeCreated -Descending | Select-Object -First 1 TimeCreated, Id, LevelDisplayName, Message`
 
-<img width="1142" height="499" alt="image" src="https://github.com/user-attachments/assets/40c45b5b-8a66-42fc-92cb-28e6ca175345" />
-
+<img width="1264" height="189" alt="image" src="https://github.com/user-attachments/assets/992c444c-6b6d-422d-853a-92d015980196" />
 
 
 
