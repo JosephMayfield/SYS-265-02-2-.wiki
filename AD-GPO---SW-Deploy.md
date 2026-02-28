@@ -20,7 +20,48 @@ Move the **WKS01 computer object** and your standard named user account into thi
 
 Delete the previously created “**Test OU**.”
 
+<img width="612" height="116" alt="image" src="https://github.com/user-attachments/assets/23b088b9-2000-4d43-866d-6dbf84ccdb93" />
+
 **Deliverable 1. Screenshot showing only your Powershell commands & output on AD01 via MGMT01:**
+
+Create Software Deploy OU:
+
+`New-ADOrganizationalUnit -Name "Software Deploy"`
+
+<img width="832" height="70" alt="image" src="https://github.com/user-attachments/assets/765e12a5-c14e-4305-8a57-b7c5488906fe" />
+
+Move Objects into New OU:
+
+`Move-ADObject -Identity "CN=wks01-joseph,CN=Computers,DC=joseph,DC=local” -TargetPath "OU=Software Deploy,DC=joseph,DC=local"`
+
+`Move-ADObject -Identity "CN=Joseph Mayfield,CN=Users,DC=joseph,DC=local" -TargetPath "OU=Software Deploy,DC=joseph,DC=local"`
+
+Delete Test OU
+
+`Get-ADOrganizationalUnit -Identity "OU=Test OU,DC=joseph,DC=local" |`
+`Set-ADObject -ProtectedFromAccidentalDeletion:$false -PassThru |`
+`Remove-ADOrganizationalUnit -Confirm:$false`
+
+<img width="1262" height="205" alt="image" src="https://github.com/user-attachments/assets/a5189a17-7894-4e2d-9d3c-a9535f13110e" />
+
+## Deploying Software via GPO
+
+One popular GPO feature is deploying software across an AD domain.
+
+On MGMT01, download the current Putty x64-bit Windows Installer Package.
+
+Next, create a Share on MGMT01 named ‘Software’ and place Putty’s .msi in it, so users and computers (via GPO) can access & install it shortly.
+
+Creating OU Share:
+
+<img width="781" height="554" alt="image" src="https://github.com/user-attachments/assets/f8bdce93-eb68-49b8-8874-61ffb988110c" />
+
+<img width="761" height="557" alt="image" src="https://github.com/user-attachments/assets/a7148395-6ff0-4182-b7ef-2ec9527b8a23" />
+
+**Deliverable 2. Screenshot showing WKS01 under regular named account, doing a quick test of the new Share on MGMT under your regular named account on WKS01 displaying regular account, hostname & share with Putty’s .msi in it, as below:**
+
+
+
 
 
 
