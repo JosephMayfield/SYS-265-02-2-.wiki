@@ -38,5 +38,6 @@ Welcome to SYS-265! In this course, we will take Systems Administration to the n
 
 ## Week 6 
 
+[AD-GPO](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/AD-GPO---SW-Deploy)
 
 
