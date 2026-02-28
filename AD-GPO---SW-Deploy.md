@@ -60,6 +60,40 @@ Creating OU Share:
 
 **Deliverable 2. Screenshot showing WKS01 under regular named account, doing a quick test of the new Share on MGMT under your regular named account on WKS01 displaying regular account, hostname & share with Putty’s .msi in it, as below:**
 
+<img width="1041" height="483" alt="image" src="https://github.com/user-attachments/assets/49b9a4a6-c0bd-47b7-8a89-935b04d8c34e" />
+
+# Create new GPO named "Deploy SW"
+
+**Install Group Policy Management on mgmt01-joseph via features**
+
+<img width="781" height="553" alt="image" src="https://github.com/user-attachments/assets/8ec6ba07-40d3-47f3-a74d-ccabdf06176f" />
+
+**Create a new GPO named Deploy SW within the Software Deploy OU**
+
+<img width="752" height="526" alt="image" src="https://github.com/user-attachments/assets/0bfce864-edd2-47b6-aaf8-3be667b470d3" />
+
+Edit the new GPO by creating a new Software installation, and assign Putty’s .msi package to deploy.
+
+<img width="789" height="577" alt="image" src="https://github.com/user-attachments/assets/316b2c49-2944-4b10-bcfb-f7484cfce080" />
+
+With the new GPO setting
+
+ * run `gpupdate /force` on WKS01
+ * allow the restart when prompted
+
+
+<img width="766" height="458" alt="image" src="https://github.com/user-attachments/assets/4931f0d6-4433-481e-bccd-06c412290715" />
+
+
+**Deliverable 3: One screenshot of Event Viewer using the GUI displaying the only single System information event log from the source Application Management Group Policy which validates “The install of application PuTTY release 0.80 (64-bit) from policy Deploy SW succeeded” on WKS01.**
+
+<img width="1288" height="790" alt="image" src="https://github.com/user-attachments/assets/21c6ffe4-dd18-474d-8066-f2851018b723" />
+
+**One screenshot of Powershell displaying the only single System information event log from source Application Management Group Policy which validates “The install of application PuTTY release 0.80 (64-bit) from policy Deploy SW succeeded” on WKS01.**
+
+`Get-EventLog -LogName System | Where-Object { $_.Source -eq "Application Management Group Policy" }`
+
+<img width="1142" height="499" alt="image" src="https://github.com/user-attachments/assets/40c45b5b-8a66-42fc-92cb-28e6ca175345" />
 
 
 
