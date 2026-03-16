@@ -40,4 +40,8 @@ Welcome to SYS-265! In this course, we will take Systems Administration to the n
 
 [AD-GPO](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/AD-GPO---SW-Deploy)
 
+## Week 7 
+
+[AI with DevOps](https://github.com/JosephMayfield/SYS-265-02-2-/wiki/AI-with-DevOps)
+
 
