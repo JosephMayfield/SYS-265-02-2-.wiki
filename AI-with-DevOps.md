@@ -111,9 +111,95 @@ Save and exit.
 
 `nano springbreak.yml`
 
-<img width="1537" height="868" alt="image" src="https://github.com/user-attachments/assets/b3399175-114f-489e-87bc-8a0426920d15" />
+<img width="804" height="618" alt="image" src="https://github.com/user-attachments/assets/65eb77ea-693a-4212-942a-75d39da708fb" />
 
-<img width="399" height="25" alt="image" src="https://github.com/user-attachments/assets/ad55a7d6-3c99-4bad-8106-e6afd65da8ac" />
+<img width="521" height="418" alt="image" src="https://github.com/user-attachments/assets/b4a3fa2e-7d90-4a90-93f2-b3f120ef8b06" />
+
+**Save with**
+
+**Ctrl+X**
+
+**Y**
+
+**Enter**
+
+## Step 4 — Run in check mode (required by your prompt)
+
+ansible-playbook springbreak.yml -i inventory.txt --check
+
+<img width="1058" height="764" alt="image" src="https://github.com/user-attachments/assets/fb11aef2-2624-42f3-b19b-7be627cd98d0" />
+
+## Step 5 — Run normally
+
+<img width="918" height="98" alt="image" src="https://github.com/user-attachments/assets/7760339b-5f83-4df2-b797-b1edc384c5c6" />
+
+`ansible-playbook springbreak.yml -i inventory.txt`
+
+## Deliverable 01 In the same Google Doc and similar to previous assignments, please include screenshots with brief descriptions related to the successfully executed 6 elements.
+
+<img width="918" height="98" alt="image" src="https://github.com/user-attachments/assets/7760339b-5f83-4df2-b797-b1edc384c5c6" />
+
+1. nginx installed on **Ansible01**
+
+**ssh deployer@ansible01-joseph**
+
+`rpm -q nginx`
+
+<img width="383" height="64" alt="image" src="https://github.com/user-attachments/assets/3ee168a9-27a1-4165-8814-114c2ed78f76" />
+
+2. vim installed on **Ansible02**
+
+**ssh deployer@ansible02-joseph**
+
+`rpm -q vim-enahcned`
+
+<img width="431" height="58" alt="image" src="https://github.com/user-attachments/assets/29246ffa-75ef-4fd5-9a9e-120e7904a51a" />
+
+3. SSH root disabled on **Ansible01**
+
+`sudo grep PermitRootLogin /etc/ssh/sshd_config`
+
+<img width="612" height="62" alt="image" src="https://github.com/user-attachments/assets/ab86924a-fb06-4c63-927d-81b1e3ae9b9a" />
+
+4. Scripts folder on **MGMT01**
+
+<img width="928" height="372" alt="image" src="https://github.com/user-attachments/assets/a6c395e9-89e6-413e-878b-e7744cb2a6f4" />
+
+5. Password length policy
+
+Run on **MGMT01:**
+
+secpol.msc
+
+Account Policies → Password Policy
+
+<img width="807" height="754" alt="image" src="https://github.com/user-attachments/assets/7064a34d-6246-4f45-a139-03159c9135ae" />
+
+6. Guest disabled
+
+`lusrmgr.msc`
+
+Users → Guest → disabled
+
+<img width="1277" height="906" alt="image" src="https://github.com/user-attachments/assets/5e7f89e8-8afc-4a1c-b938-9d96e19d744c" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
