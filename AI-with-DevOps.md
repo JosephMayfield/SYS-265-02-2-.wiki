@@ -109,6 +109,12 @@ Save and exit.
 
 `cd ~/ansible`
 
+**Deliverable 01 — Playbook**
+
+[springbreak.yml file](https://github.com/JosephMayfield/SYS-265-02-2-/blob/main/springbreak.yml)
+
+or type it by doing so below:
+
 `nano springbreak.yml`
 
 <img width="804" height="618" alt="image" src="https://github.com/user-attachments/assets/65eb77ea-693a-4212-942a-75d39da708fb" />
@@ -139,7 +145,7 @@ ansible-playbook springbreak.yml -i inventory.txt --check
 
 <img width="918" height="98" alt="image" src="https://github.com/user-attachments/assets/7760339b-5f83-4df2-b797-b1edc384c5c6" />
 
-1. nginx installed on **Ansible01**
+**Deliverable 2 nginx installed on **Ansible01****
 
 **ssh deployer@ansible01-joseph**
 
@@ -147,7 +153,7 @@ ansible-playbook springbreak.yml -i inventory.txt --check
 
 <img width="383" height="64" alt="image" src="https://github.com/user-attachments/assets/3ee168a9-27a1-4165-8814-114c2ed78f76" />
 
-2. vim installed on **Ansible02**
+**Deliverable 3 vim installed on Ansible02**
 
 **ssh deployer@ansible02-joseph**
 
@@ -155,17 +161,17 @@ ansible-playbook springbreak.yml -i inventory.txt --check
 
 <img width="431" height="58" alt="image" src="https://github.com/user-attachments/assets/29246ffa-75ef-4fd5-9a9e-120e7904a51a" />
 
-3. SSH root disabled on **Ansible01**
+**Deliverable 4 SSH root disabled on Ansible01**
 
 `sudo grep PermitRootLogin /etc/ssh/sshd_config`
 
 <img width="612" height="62" alt="image" src="https://github.com/user-attachments/assets/ab86924a-fb06-4c63-927d-81b1e3ae9b9a" />
 
-4. Scripts folder on **MGMT01**
+**Deliverable 5 Scripts folder on MGMT01**
 
 <img width="928" height="372" alt="image" src="https://github.com/user-attachments/assets/a6c395e9-89e6-413e-878b-e7744cb2a6f4" />
 
-5. Password length policy
+**Deliverable 6 Password length policy**
 
 Run on **MGMT01:**
 
@@ -175,7 +181,7 @@ Account Policies → Password Policy
 
 <img width="807" height="754" alt="image" src="https://github.com/user-attachments/assets/7064a34d-6246-4f45-a139-03159c9135ae" />
 
-6. Guest disabled
+**Deliverable 7 Guest disabled**
 
 `lusrmgr.msc`
 
