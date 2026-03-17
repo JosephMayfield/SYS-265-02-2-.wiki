@@ -66,13 +66,9 @@ Successful output:
 
 ## Step 5 — Result
 
-
-***
-
-
 After completing these steps, Ansible was able to communicate with the Windows machines, allowing playbooks to be executed for system administration, system hardening, and AD DS configuration tasks.
 
-We are currently at the assignment stage where you need to create and run the playbook with the 6 selected elements. I’ll restate the steps cleanly without emojis.
+We are currently at the assignment stage where you need to create and run the playbook with the 6 selected elements.
 
 ## Step 1 — Confirm the six elements being used
 
