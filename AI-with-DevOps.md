@@ -61,6 +61,7 @@ After correcting the inventory file and enabling WinRM, the following command wa
 Successful output:
 
 **mgmt01-joseph | SUCCESS**
+
 **wks01-joseph | SUCCESS**
 
 Step 5 — Result
