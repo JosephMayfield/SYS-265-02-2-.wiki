@@ -26,7 +26,7 @@ Note: Ubuntu has a different group for admins than RockyOS. **(Hint: use the id 
 
 ## To begin, enter bash
 
-<img width="213" height="33" alt="{4E5B99CF-69F2-48EF-BD06-98420EEEBED5}" src="https://github.com/user-attachments/assets/d3dc3c78-a002-4ff6-8b64-b35ce4b685c7" /
+<img width="213" height="33" alt="image" src="https://github.com/user-attachments/assets/f4b1cf50-6140-4f46-90e4-c31d960c0a3a" />
 
 ## Creating a new Sudo User
 
